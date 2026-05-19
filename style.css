@@ -1,0 +1,33 @@
+
+
+.card5{
+    background-color: rgba(64, 235, 21, 0.932);
+    width: 150px;
+    height: 150px;
+    animation-name: div5;
+    animation-duration: 3s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    margin: 50px 50px;text-align: center;
+    display: flex;
+    align-items: center;
+}
+@keyframes div5 {
+    from{
+        transform: translate(10px, 10px) rotate(0) scale(0.8);
+       background-color: rgba(235, 178, 21, 0.932);
+       color: black;
+       font-size: 23px;
+    } to{
+        transform: translate(200px, 200px) rotate(360deg) scale(2);
+        color: rgb(0, 219, 248);
+        background-color: rgb(187, 42, 42);
+        font-size: 35px;
+    }
+}
+
+
+
+ 
+
+
